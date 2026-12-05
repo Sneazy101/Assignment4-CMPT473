@@ -1,0 +1,7 @@
+# The adapted grammar generator with percentile-cost expansion selection,
+# batches merged through the fuzzer binary.
+name = "G2"
+kind = "generator"
+trials = 5
+duration_s = 20
+generator = ["uv", "run", "--project", "../sheetgen", "sheetgen", "adapted2"]

@@ -1,0 +1,7 @@
+# The adapted3 grammar generator: 5 to 200 independently derived lines per
+# sheet, batches merged through the fuzzer binary.
+name = "G3"
+kind = "generator"
+trials = 5
+duration_s = 20
+generator = ["uv", "run", "--project", "../sheetgen", "sheetgen", "adapted3"]

@@ -1,0 +1,23 @@
+[G0] trial 1 at     0 s, started, 20 s of fuzzing and then tracing
+[G0] trial 1 at    52 s, fuzzing finished
+[G0] trial 1 at    52 s, tracing the coverage of 27 corpus inputs
+[G0] trial 1 at    52 s, done, tracing took 0.2 s
+[G0] trial 2 at     0 s, started, 20 s of fuzzing and then tracing
+[G0] trial 2 at    52 s, fuzzing finished
+[G0] trial 2 at    52 s, tracing the coverage of 24 corpus inputs
+[G0] trial 2 at    52 s, done, tracing took 0.1 s
+[G0] trial 3 at     0 s, started, 20 s of fuzzing and then tracing
+[G0] trial 3 at    50 s, the merge of batch 0 was still running after 50 s, so it was stopped
+[G0] trial 3 at    50 s, fuzzing finished
+[G0] trial 3 at    50 s, tracing the coverage of 0 corpus inputs
+[G0] trial 3 at    50 s, done, tracing took 0.0 s
+[G0] trial 4 at     0 s, started, 20 s of fuzzing and then tracing
+[G0] trial 4 at    50 s, the merge of batch 0 was still running after 50 s, so it was stopped
+[G0] trial 4 at    50 s, fuzzing finished
+[G0] trial 4 at    50 s, tracing the coverage of 0 corpus inputs
+[G0] trial 4 at    50 s, done, tracing took 0.0 s
+[G0] trial 5 at     0 s, started, 20 s of fuzzing and then tracing
+[G0] trial 5 at    50 s, the merge of batch 0 was still running after 50 s, so it was stopped
+[G0] trial 5 at    50 s, fuzzing finished
+[G0] trial 5 at    50 s, tracing the coverage of 0 corpus inputs
+[G0] trial 5 at    50 s, done, tracing took 0.0 s

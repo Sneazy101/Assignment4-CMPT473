@@ -1,0 +1,8 @@
+# Hybrid: byte-level fuzzing (libFuzzer) started from the provided seeds plus
+# grammar-generated inputs. seeds-x/ holds seeds/*.sheet and the adapted3
+# inputs (--count 300 --seed 0) that run without crashing or hanging.
+name = "X"
+kind = "libfuzzer"
+trials = 5
+duration_s = 20
+seeds = "seeds-x"

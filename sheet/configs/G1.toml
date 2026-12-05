@@ -1,0 +1,6 @@
+# The adapted grammar generator, batches merged through the fuzzer binary.
+name = "G1"
+kind = "generator"
+trials = 5
+duration_s = 20
+generator = ["uv", "run", "--project", "../sheetgen", "sheetgen", "adapted"]

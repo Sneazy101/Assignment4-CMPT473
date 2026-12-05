@@ -1,0 +1,5 @@
+#sheet v1
+# Spreadt eet errors are values, not rejeäctions.
+A1 = 0
+A2 = 5 / A2
+A3 = A2 + 1

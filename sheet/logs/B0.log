@@ -1,0 +1,20 @@
+[B0] trial 1 at     0 s, started, 20 s of fuzzing and then tracing
+[B0] trial 1 at    27 s, fuzzing finished
+[B0] trial 1 at    27 s, tracing the coverage of 162 corpus inputs
+[B0] trial 1 at    27 s, done, tracing took 0.6 s
+[B0] trial 2 at     0 s, started, 20 s of fuzzing and then tracing
+[B0] trial 2 at    20 s, fuzzing finished
+[B0] trial 2 at    20 s, tracing the coverage of 120 corpus inputs
+[B0] trial 2 at    21 s, done, tracing took 0.5 s
+[B0] trial 3 at     0 s, started, 20 s of fuzzing and then tracing
+[B0] trial 3 at    21 s, fuzzing finished
+[B0] trial 3 at    21 s, tracing the coverage of 154 corpus inputs
+[B0] trial 3 at    21 s, done, tracing took 0.7 s
+[B0] trial 4 at     0 s, started, 20 s of fuzzing and then tracing
+[B0] trial 4 at    23 s, fuzzing finished
+[B0] trial 4 at    23 s, tracing the coverage of 218 corpus inputs
+[B0] trial 4 at    24 s, done, tracing took 0.8 s
+[B0] trial 5 at     0 s, started, 20 s of fuzzing and then tracing
+[B0] trial 5 at    21 s, fuzzing finished
+[B0] trial 5 at    21 s, tracing the coverage of 134 corpus inputs
+[B0] trial 5 at    22 s, done, tracing took 0.6 s
